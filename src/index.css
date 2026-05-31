@@ -21,4 +21,5 @@ body {
   background-color: var(--color-brand-primary);
   border-color: var(--color-text-primary);
   color: var(--color-text-primary);
+  box-sizing: border-box;
 }

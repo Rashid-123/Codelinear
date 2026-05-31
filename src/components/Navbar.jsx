@@ -1,7 +1,7 @@
 import { ChevronDown } from "lucide-react"
 export default function Navbar() {
     return (
-        <div className="fixed top-[30px] w-max left-1/2 -translate-x-1/2 p-[10px] rounded-[12px] flex gap-[160px] items-center bg-[#2F2F2FB2] backdrop-blur-[15px] z-50">
+        <div className="fixed top-[30px] w-max left-1/2 -translate-x-1/2 p-[10px] rounded-[12px] flex gap-[160px] items-center bg-[#2F2F2FB2] backdrop-blur-[15px] z-2000">
             <div>
                 <p className="text-[24px] font-medium leading-[1.2]" >N7</p>
             </div>
