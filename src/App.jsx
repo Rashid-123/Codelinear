@@ -16,13 +16,18 @@ function App() {
       <Navbar />
       <Hero />
       <Frame13 />
+      <div className='h-[0.1px] bg-black opacity-40'></div>
       <Frame12 />
       <Frame80 />
+      <div className='h-[0.1px] bg-black opacity-40'></div>
       <Frame82 />
       <Frame79 />
       <Frame40 />
+      <div className='h-[0.1px] bg-black opacity-40'></div>
       <Frame41 />
+      <div className='h-[0.1px] bg-black opacity-40'></div>
       <Frame43 />
+      <div className='h-[0.1px] bg-black opacity-40'></div>
       <Frame42 />
     </main>
   )

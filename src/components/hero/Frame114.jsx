@@ -13,7 +13,7 @@ export default function Frame114() {
 
             if (frameRef.current) {
                 const rotateX = scrollY * 0.04   
-                const rotateY = scrollY * -0.03  
+                const rotateY = scrollY * -0.04  
 
                 frameRef.current.style.transform = `perspective(800px) rotateX(${rotateX}deg) rotateY(${rotateY}deg)`
             }

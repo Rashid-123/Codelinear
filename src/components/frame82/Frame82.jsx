@@ -3,7 +3,7 @@ import Frame1 from "../Frame1";
 import Frame2 from "../Frame2";
 export default function Frame82() {
     return (
-        <div className="h-[680px] max-w-[1440px] mx-auto px-6 md:px-12">
+        <div className="py-[110px] max-w-[1440px] mx-auto px-6 md:px-12">
             <div className="flex items-center relative rounded-[28px] bg-gradient-to-r from-[#031E2A] to-[#000D12] h-[430px] p-[65px] overflow-hidden">
                 <img src={cb7} className="absolute  max-h-[390px] top-0 right-0 " />
 
