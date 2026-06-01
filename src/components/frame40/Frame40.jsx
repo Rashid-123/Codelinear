@@ -1,5 +1,5 @@
 import Frame2 from "../Frame2";
-import Frame36 from "./Frame36";
+import Frame36 from "../../components/Frame36";
 import Arrow from "./Arrow";
 import star from "../../assets/frame40/star.svg"
 
