@@ -11,7 +11,7 @@ export default function Navbar() {
                     <div className="flex items-center gap-1">  <button>RESOURCES </button> <ChevronDown className="w-5 h-5" /> </div>
                     <div className="flex items-center gap-1">  <button>ABOUT US</button>  </div>
                 </div>
-                <button className="py-[5px] px-[36px] rounded-md border font-normal text-xs font-chivo uppercase leading-[1.3] transition-all duration-300 hover:text-[#003ACE] hover:bg-none  hover:bg-white hover:border-none">
+                <button className="py-[5px] px-[36px] rounded-md border font-normal text-xs font-chivo uppercase leading-[1.3] transition-all duration-300 hover:text-[#003ACE] hover:bg-none  hover:bg-white hover:border-transparent">
                     REQUEST DEMO
                 </button>
             </div>

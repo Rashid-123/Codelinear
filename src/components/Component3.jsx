@@ -5,6 +5,7 @@ export default function Component3() {
         <p className="font-chivo text-normal text-[14px] leading-[1.3] uppercase">
             learn more
         </p>
+
         <img src={arrow} width="13px" height="12px" alt="arrow" />
 
         {/* The animated bottom border */}
